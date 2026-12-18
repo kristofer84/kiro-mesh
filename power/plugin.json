@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "kiro-mesh",
+  "version": "0.1.0",
+  "description": "Messaging and shared state between kiro-cli sessions on this host: peers, durable messages, ask/reply, statuses, and a shared state store with human-approved global preferences.",
+  "author": { "name": "Kristofer Nilsson", "url": "https://github.com/kristofer84" },
+  "keywords": ["kiro-mesh", "mesh", "peer", "peers", "inbox", "other session", "check with", "ask session", "shared state", "mesh_send", "mesh_ask"],
+  "homepage": "https://github.com/kristofer84/kiro-mesh#readme",
+  "repository": "https://github.com/kristofer84/kiro-mesh",
+  "license": "MIT"
+}

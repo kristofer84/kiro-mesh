@@ -1,0 +1,14 @@
+[Unit]
+Description=kiro-mesh wake (prompts idle kiro-cli tmux panes when mail arrives)
+After=kiro-mesh-hub.service
+
+[Service]
+Type=simple
+ExecStart=__NODE__ --no-warnings __DIR__/kiro-mesh-wake.mjs
+Environment=HOME=__HOME__
+Environment=PATH=__NODE_DIR__:/usr/local/bin:/usr/bin:/bin
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

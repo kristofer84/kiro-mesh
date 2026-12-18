@@ -1,0 +1,12 @@
+[Unit]
+Description=kiro-mesh hub (loopback messaging + shared state for kiro-cli sessions)
+
+[Service]
+Type=simple
+ExecStart=__NODE__ --no-warnings __DIR__/kiro-mesh-hub.mjs
+Environment=HOME=__HOME__
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

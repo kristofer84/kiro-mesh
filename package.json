@@ -1,0 +1,14 @@
+{
+  "name": "kiro-mesh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local message + shared-state mesh for Kiro CLI sessions on one host",
+  "license": "MIT",
+  "author": "Kristofer Nilsson",
+  "repository": { "type": "git", "url": "git+https://github.com/kristofer84/kiro-mesh.git" },
+  "homepage": "https://github.com/kristofer84/kiro-mesh#readme",
+  "bugs": { "url": "https://github.com/kristofer84/kiro-mesh/issues" },
+  "keywords": ["kiro", "kiro-cli", "mcp", "agent-plugins", "tmux"],
+  "engines": { "node": ">=22.5" },
+  "scripts": { "test": "node --test 'test/*.test.mjs'" }
+}
